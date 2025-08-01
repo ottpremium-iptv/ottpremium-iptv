@@ -1,16 +1,13 @@
-## Hi there 👋
+📺 OTT Premium – Abonnement IPTV 2025
 
-<!--
-**ottpremium-iptv/ottpremium-iptv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔥 Pourquoi nous choisir ?
+- +10 000 chaînes en HD & Full HD
+- Tous les sports, films, séries Netflix / Prime / Disney+
+- Serveurs stables, streaming fluide
+- 100 % compatible (Smart TV, Android, iOS, PC/Mac)
+- Support client réactif
 
-Here are some ideas to get you started:
+👉 Lien officiel : [https://ottpremium.space](https://ottpremium.space)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📣 Tags SEO :
+`#iptv #abonnementiptv #ottpremium #iptvfrance #iptvpremium #iptv2025`
